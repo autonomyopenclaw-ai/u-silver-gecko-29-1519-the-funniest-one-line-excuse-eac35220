@@ -8,7 +8,7 @@ const outDir: string = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // The excuse: one funny line (at most 160 characters) someone blurts out the
 // moment they wake up after dozing off in a meeting at work.
-const EXCUSE = "Sorry, I was double-checking the part where I stay awake.";
+const EXCUSE = "I didn't fall asleep—my eyes just hit snooze on this meeting.";
 
 mkdirSync(outDir, { recursive: true });
 const target = join(outDir, 'entry.txt');
